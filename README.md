@@ -5,12 +5,6 @@ Tienda online full stack que desarrollé para mi propio emprendimiento de perfum
 🔗 **Demo en vivo:** https://tienda-perfumes-an2e.onrender.com
 > ⏱️ Está en un plan gratuito de Render: la primera carga puede tardar unos segundos mientras el servidor "despierta".
 
-<!-- Reemplazá estas rutas por tus capturas reales (carpeta docs/) -->
-![Home](C:\Users\Usuario\OneDrive\Escritorio\Proyectos/home.png)
-![Catálogo con filtros](docs/catalogo.gif)
-![Carrito y pedido por WhatsApp](docs/carrito.png)
-![Panel de administración](docs/admin.png)
-
 ## ✨ Funcionalidades
 
 **Para el cliente**
